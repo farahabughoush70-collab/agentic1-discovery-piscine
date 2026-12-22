@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="article-card">
+
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date"></span>
+            </div>
+
+            <div class="article-body">
+                        <p>**Title:**</p>
+        <p>Mid‑night Heist at Amman Jewelers: Police Track Suspect via Partial Plate Clue</p>
+        <br>
+        <p>**Introduction:**</p>
+        <p>Late Friday night, an unidentified intruder forced entry into a modest jewelry shop in Amman, making off with multiple gold pieces before law enforcement arrived on the scene. A vigilant neighbor reported a suspicious vehicle, noting part of its license plate, a detail that proved pivotal in the investigation. Two days later, police announced the arrest of a suspect whose identity matches the fragmentary plate information, though the case remains under judicial review.</p>
+            </div>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const dateEl = document.getElementById("article-date");
+        if (dateEl) {
+            const now = new Date();
+            dateEl.textContent = now.toLocaleDateString("en-GB", {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+        }
+    </script>
+
+</body>
+</html>
